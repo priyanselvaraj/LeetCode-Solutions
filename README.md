@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
+| [3456-find-special-substring-of-length-k](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
 ## Math
 |  |
 | ------- |
