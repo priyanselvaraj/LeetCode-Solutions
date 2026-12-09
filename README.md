@@ -17,4 +17,12 @@
 |  |
 | ------- |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
+## Math
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
