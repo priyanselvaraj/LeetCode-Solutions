@@ -20,6 +20,7 @@
 | ------- |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [3456-find-special-substring-of-length-k](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
@@ -60,4 +61,9 @@
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
