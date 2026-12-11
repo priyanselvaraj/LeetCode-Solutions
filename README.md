@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [3456-find-special-substring-of-length-k](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -68,6 +69,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
