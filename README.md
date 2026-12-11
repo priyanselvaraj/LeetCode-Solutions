@@ -56,6 +56,7 @@
 ## Array
 |  |
 | ------- |
+| [0057-insert-interval](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Simulation
 |  |
