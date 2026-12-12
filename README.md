@@ -26,6 +26,7 @@
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0060-permutation-sequence](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 ## Array
 |  |
 | ------- |
