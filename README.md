@@ -8,6 +8,7 @@
 | [0177-nth-highest-salary](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0180-consecutive-numbers) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 ## Linked List
 |  |
 | ------- |
