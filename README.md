@@ -7,6 +7,7 @@
 | [0176-second-highest-salary](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0177-nth-highest-salary) |
 | [0178-rank-scores](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0178-rank-scores) |
+| [0180-consecutive-numbers](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0180-consecutive-numbers) |
 ## Linked List
 |  |
 | ------- |
