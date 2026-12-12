@@ -20,6 +20,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0065-valid-number](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0065-valid-number) |
+| [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [3456-find-special-substring-of-length-k](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
@@ -63,11 +64,13 @@
 |  |
 | ------- |
 | [0057-insert-interval](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0057-insert-interval) |
+| [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
+| [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
