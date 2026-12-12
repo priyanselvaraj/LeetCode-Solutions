@@ -27,6 +27,7 @@
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | ------- |
 | [0057-insert-interval](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -75,4 +77,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
