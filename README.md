@@ -10,6 +10,7 @@
 | [0180-consecutive-numbers](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0180-consecutive-numbers) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1148-article-views-i) |
+| [1179-reformat-department-table](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1179-reformat-department-table) |
 ## Linked List
 |  |
 | ------- |
