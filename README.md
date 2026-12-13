@@ -9,6 +9,7 @@
 | [0178-rank-scores](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0180-consecutive-numbers) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
+| [1148-article-views-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1148-article-views-i) |
 ## Linked List
 |  |
 | ------- |
