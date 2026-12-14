@@ -74,6 +74,7 @@
 | [0057-insert-interval](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0075-sort-colors](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
@@ -87,6 +88,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
@@ -113,4 +115,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 <!---LeetCode Topics End-->
