@@ -30,6 +30,7 @@
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1598-crawler-log-folder](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [1844-replace-all-digits-with-characters](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3456-find-special-substring-of-length-k](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
@@ -125,4 +126,8 @@
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## Prefix Sum
+|  |
+| ------- |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 <!---LeetCode Topics End-->
