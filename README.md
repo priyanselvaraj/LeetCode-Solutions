@@ -13,6 +13,7 @@
 | [1179-reformat-department-table](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1179-reformat-department-table) |
 | [1211-queries-quality-and-percentage](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1211-queries-quality-and-percentage) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+| [1587-bank-account-summary-ii](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1587-bank-account-summary-ii) |
 ## Linked List
 |  |
 | ------- |
