@@ -42,6 +42,7 @@
 | ------- |
 | [0060-permutation-sequence](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
+| [0908-smallest-range-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
@@ -83,6 +84,7 @@
 | [0075-sort-colors](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0503-next-greater-element-ii](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0682-baseball-game) |
+| [0908-smallest-range-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1598-crawler-log-folder](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
