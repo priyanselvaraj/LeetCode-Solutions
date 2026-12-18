@@ -32,6 +32,7 @@
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0925-long-pressed-name](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0925-long-pressed-name) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1598-crawler-log-folder](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
 | [1844-replace-all-digits-with-characters](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -123,6 +124,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0925-long-pressed-name](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0925-long-pressed-name) |
 ## Quicksort
 |  |
 | ------- |
