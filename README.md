@@ -32,6 +32,7 @@
 | [0065-valid-number](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
+| [0402-remove-k-digits](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0925-long-pressed-name](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0925-long-pressed-name) |
@@ -108,6 +109,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
+| [0402-remove-k-digits](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -120,6 +122,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -142,6 +145,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Prefix Sum
