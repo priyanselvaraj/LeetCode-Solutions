@@ -152,4 +152,8 @@
 |  |
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0884-uncommon-words-from-two-sentences) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1009-complement-of-base-10-integer](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1009-complement-of-base-10-integer) |
 <!---LeetCode Topics End-->
