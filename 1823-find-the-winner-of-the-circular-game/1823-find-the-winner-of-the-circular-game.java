@@ -4,14 +4,11 @@ class Solution {
         for(int i=1;i<=n;i++){
             q.offer(i);
         }
-        int c=0;
         while(q.size()!=1){
-            while(c!=k-1){
+            for(int i=1;i<k;i++){
                 q.offer(q.poll());
-                c++;
             }
             q.poll();
-            c=0;
         }
         return q.peek();
     }
