@@ -52,6 +52,7 @@
 | [0060-permutation-sequence](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
@@ -85,6 +86,7 @@
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0060-permutation-sequence](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Array
 |  |
 | ------- |
@@ -98,6 +100,7 @@
 | [1002-find-common-characters](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1002-find-common-characters) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1598-crawler-log-folder](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1598-crawler-log-folder) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
@@ -105,6 +108,7 @@
 | ------- |
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0682-baseball-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0682-baseball-game) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2295-replace-elements-in-an-array](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
@@ -163,4 +167,8 @@
 |  |
 | ------- |
 | [1009-complement-of-base-10-integer](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1009-complement-of-base-10-integer) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
