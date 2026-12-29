@@ -92,6 +92,7 @@
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0057-insert-interval](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0075-sort-colors](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0075-sort-colors) |
@@ -177,6 +178,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0079-word-search](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0079-word-search) |
 ## Matrix
 |  |
