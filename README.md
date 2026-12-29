@@ -35,6 +35,7 @@
 | [0065-valid-number](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0071-simplify-path) |
+| [0079-word-search](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0402-remove-k-digits](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0859-buddy-strings](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -66,6 +67,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0872-leaf-similar-trees) |
 ## Binary Tree
@@ -93,6 +95,7 @@
 | [0057-insert-interval](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0068-text-justification](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0075-sort-colors](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0503-next-greater-element-ii](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0908-smallest-range-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
@@ -171,4 +174,12 @@
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
