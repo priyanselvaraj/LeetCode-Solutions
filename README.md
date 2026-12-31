@@ -54,6 +54,7 @@
 | [0836-rectangle-overlap](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
 | [0908-smallest-range-i](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/0908-smallest-range-i) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/priyanselvaraj/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
